@@ -19,7 +19,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Caesar+Dressing&family=Inter:wght@400;500;600;700&family=Noto+Sans+Runic&display=swap"
         rel="stylesheet"
     >
     <link rel="stylesheet" href="assets/css/styles.css">
@@ -36,48 +36,13 @@
     <canvas id="ambientCanvas" aria-hidden="true"></canvas>
     <div class="subtle-grain" aria-hidden="true"></div>
 
-    <!-- Minimal Frosted Navbar -->
-    <header class="nav-wrap">
-        <nav class="nav" aria-label="Primary navigation">
-            <a href="#top" class="nav-brand">
-                <img
-                    class="nav-avatar"
-                    src="https://avatars.githubusercontent.com/u/81786979?v=4"
-                    alt="@almightygodthor avatar"
-                    width="32"
-                    height="32"
-                >
-                <span class="nav-handle">@almightygodthor</span>
-            </a>
-
-            <div class="nav-links">
-                <a href="#sponsor" class="nav-link">Sponsor</a>
-                <a href="#steps" class="nav-link">How to Donate</a>
-            </div>
-
-            <a
-                href="https://github.com/sponsors/almightygodthor"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="nav-btn"
-            >
-                Sponsor on GitHub
-            </a>
-        </nav>
-    </header>
-
     <main id="top" class="page">
         <!-- Hero -->
-        <section class="frost hero" data-reveal>
+        <section class="frost hero">
             <div>
-                <div class="hero-tag">
-                    <span class="status-dot"></span>
-                    Open-Source Sponsorship
-                </div>
-
                 <h1>
                     Keep The Forge<br>
-                    <span>Running.</span>
+                    <span class="runic-accent">Running.</span>
                 </h1>
 
                 <p class="hero-lead">
@@ -86,14 +51,256 @@
                 </p>
 
                 <div class="actions">
-                    <a
-                        href="https://github.com/sponsors/almightygodthor"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="btn-primary"
-                    >
-                        Sponsor on GitHub
-                    </a>
+                    <div class="sponsor-groot-wrap">
+                        <!-- Bold-inked sculpted braided-wood Baby Groot standing on the button & gripping the Global board -->
+                        <svg
+                            class="groot-character"
+                            viewBox="0 0 210 198"
+                            width="196"
+                            height="185"
+                            fill="none"
+                            aria-hidden="true"
+                        >
+                            <defs>
+                                <!-- Tall head bark gradient with mossy olive crown top -->
+                                <linearGradient id="gHeadBark" x1="75" y1="6" x2="88" y2="80" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#657c32" />
+                                    <stop offset="22%" stop-color="#8b763d" />
+                                    <stop offset="46%" stop-color="#b88454" />
+                                    <stop offset="82%" stop-color="#8e5b34" />
+                                    <stop offset="100%" stop-color="#533018" />
+                                </linearGradient>
+                                <linearGradient id="gHeadShade" x1="50" y1="20" x2="105" y2="75" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#4e2d16" stop-opacity="0.7" />
+                                    <stop offset="45%" stop-color="#b88454" stop-opacity="0" />
+                                    <stop offset="100%" stop-color="#2c170b" stop-opacity="0.65" />
+                                </linearGradient>
+                                <linearGradient id="gWoodLight" x1="0" y1="0" x2="1" y2="1">
+                                    <stop offset="0%" stop-color="#d29c6a" />
+                                    <stop offset="55%" stop-color="#9e673b" />
+                                    <stop offset="100%" stop-color="#58331a" />
+                                </linearGradient>
+                                <linearGradient id="gWoodMid" x1="0" y1="0" x2="0" y2="1">
+                                    <stop offset="0%" stop-color="#b88150" />
+                                    <stop offset="60%" stop-color="#82502a" />
+                                    <stop offset="100%" stop-color="#452510" />
+                                </linearGradient>
+                                <linearGradient id="gWoodDark" x1="0" y1="0" x2="1" y2="1">
+                                    <stop offset="0%" stop-color="#85532c" />
+                                    <stop offset="100%" stop-color="#351b0b" />
+                                </linearGradient>
+                                <linearGradient id="gMossLeaf" x1="0" y1="0" x2="1" y2="1">
+                                    <stop offset="0%" stop-color="#a3e635" />
+                                    <stop offset="60%" stop-color="#4d7c0f" />
+                                    <stop offset="100%" stop-color="#1e3a12" />
+                                </linearGradient>
+                                <radialGradient id="gDeepEye" cx="48%" cy="46%" r="54%">
+                                    <stop offset="0%" stop-color="#23120b" />
+                                    <stop offset="72%" stop-color="#0a0503" />
+                                    <stop offset="100%" stop-color="#3b1e10" />
+                                </radialGradient>
+                            </defs>
+
+                            <!-- === BRAIDED WOODY ARM REACHING AROUND LEFT OF BUTTON TO GRIP GLOBAL BOARD === -->
+                            <!-- Back dark outline & base silhouette of reaching braided arm -->
+                            <path
+                                d="M58 84 C36 86, 12 100, 12 128 C12 154, 28 168, 66 171 C92 173, 134 169, 162 173"
+                                stroke="#0d0704"
+                                stroke-width="11.5"
+                                stroke-linecap="round"
+                            />
+                            <!-- Braided wood strand A (outer thick fiber) -->
+                            <path
+                                d="M58 84 C36 86, 12 100, 12 128 C12 154, 28 168, 66 171 C92 173, 134 169, 162 173"
+                                stroke="url(#gWoodMid)"
+                                stroke-width="7.6"
+                                stroke-linecap="round"
+                            />
+                            <!-- Braided wood strand B (twisting cross fiber with ink edge) -->
+                            <path
+                                d="M55 88 C33 93, 18 110, 17 132 C16 150, 36 164, 66 169 C88 172, 118 166, 146 170"
+                                stroke="#0d0704"
+                                stroke-width="4.4"
+                                stroke-linecap="round"
+                            />
+                            <path
+                                d="M55 88 C33 93, 18 110, 17 132 C16 150, 36 164, 66 169 C88 172, 118 166, 146 170"
+                                stroke="url(#gWoodLight)"
+                                stroke-width="2.6"
+                                stroke-linecap="round"
+                            />
+                            <!-- Braided wood strand C (upper highlight rib) -->
+                            <path
+                                d="M57 82 C34 85, 10 100, 11 127 C12 151, 27 166, 62 169"
+                                stroke="#d29c6a"
+                                stroke-width="1.35"
+                                stroke-linecap="round"
+                                opacity="0.7"
+                            />
+                            <!-- Bark cross-grain hatches along reaching root -->
+                            <path d="M22 102 L27 106 M13 122 L19 124 M19 144 L25 141 M39 162 L42 156" stroke="#1b0d06" stroke-width="1.4" stroke-linecap="round" />
+
+                            <!-- Small gnarly twigs & moss leaves sprouting along the reaching braided arm -->
+                            <path d="M13 108 C6 105, 4 98, 9 95" stroke="#0d0704" stroke-width="2.8" stroke-linecap="round" />
+                            <path d="M13 108 C6 105, 4 98, 9 95" stroke="#7d4f2b" stroke-width="1.4" stroke-linecap="round" />
+                            <path d="M8 97 C2 93, 2 86, 9 86 C12 89, 12 94, 8 97 Z" fill="url(#gMossLeaf)" stroke="#0d0704" stroke-width="1.2" />
+
+                            <path d="M16 146 C9 149, 6 155, 12 159" stroke="#0d0704" stroke-width="2.6" stroke-linecap="round" />
+                            <path d="M16 146 C9 149, 6 155, 12 159" stroke="#7d4f2b" stroke-width="1.3" stroke-linecap="round" />
+                            <path d="M11 158 C5 161, 6 167, 13 166 C15 163, 14 159, 11 158 Z" fill="url(#gMossLeaf)" stroke="#0d0704" stroke-width="1.1" />
+
+                            <path d="M116 170 C114 163, 118 158, 122 161" stroke="#0d0704" stroke-width="2.2" stroke-linecap="round" />
+                            <path d="M121 161 C124 156, 130 158, 127 164 C124 165, 121 163, 121 161 Z" fill="url(#gMossLeaf)" stroke="#0d0704" stroke-width="1.1" />
+
+                            <!-- Sculpted chunky 4-knuckle wooden hand gripping LEFT top corner of Global board (around x=58..76, y=166..184) -->
+                            <path d="M58 167 C56 173, 55 178, 58 182" stroke="#0d0704" stroke-width="5.2" stroke-linecap="round" />
+                            <path d="M58 167 C56 173, 55 178, 58 182" stroke="url(#gWoodLight)" stroke-width="2.8" stroke-linecap="round" />
+                            <path d="M64 168 C63 175, 64 180, 67 183" stroke="#0d0704" stroke-width="5.2" stroke-linecap="round" />
+                            <path d="M64 168 C63 175, 64 180, 67 183" stroke="url(#gWoodMid)" stroke-width="2.8" stroke-linecap="round" />
+                            <path d="M70 169 C70 175, 72 179, 75 181" stroke="#0d0704" stroke-width="4.6" stroke-linecap="round" />
+                            <path d="M70 169 C70 175, 72 179, 75 181" stroke="url(#gWoodLight)" stroke-width="2.4" stroke-linecap="round" />
+                            <!-- Knuckle bark lines -->
+                            <path d="M57 175 L59 175 M64 176 L66 176 M71 175 L73 175" stroke="#1d0e06" stroke-width="1.2" stroke-linecap="round" />
+
+                            <!-- Sculpted woody claw fingers gripping RIGHT top corner of Global board (around x=148..168, y=166..184) -->
+                            <path d="M150 170 C148 176, 148 180, 151 183" stroke="#0d0704" stroke-width="5" stroke-linecap="round" />
+                            <path d="M150 170 C148 176, 148 180, 151 183" stroke="url(#gWoodMid)" stroke-width="2.6" stroke-linecap="round" />
+                            <path d="M156 171 C156 177, 157 181, 159 183" stroke="#0d0704" stroke-width="5.2" stroke-linecap="round" />
+                            <path d="M156 171 C156 177, 157 181, 159 183" stroke="url(#gWoodLight)" stroke-width="2.8" stroke-linecap="round" />
+                            <path d="M162 172 C164 176, 165 180, 163 183" stroke="#0d0704" stroke-width="4.6" stroke-linecap="round" />
+                            <path d="M162 172 C164 176, 165 180, 163 183" stroke="url(#gWoodMid)" stroke-width="2.4" stroke-linecap="round" />
+
+                            <!-- === SCULPTED BRAIDED-WOOD GROOT STANDING ON TOP OF BUTTON (feet at y=114) === -->
+                            <!-- Back twig sprouts on shoulders -->
+                            <path d="M56 79 L44 69 M48 72 L42 74" stroke="#0d0704" stroke-width="3.6" stroke-linecap="round" />
+                            <path d="M56 79 L44 69 M48 72 L42 74" stroke="#7d4f2b" stroke-width="1.8" stroke-linecap="round" />
+                            <path d="M90 80 L102 71 M98 73 L105 75" stroke="#0d0704" stroke-width="3.6" stroke-linecap="round" />
+                            <path d="M90 80 L102 71 M98 73 L105 75" stroke="#7d4f2b" stroke-width="1.8" stroke-linecap="round" />
+                            <path d="M102 71 C106 66, 111 68, 108 73 C105 75, 102 73, 102 71 Z" fill="url(#gMossLeaf)" stroke="#0d0704" stroke-width="1.1" />
+
+                            <!-- Right muscular braided arm resting with a chunky 4-knuckle wooden fist on top of button -->
+                            <path
+                                d="M88 80 C98 83, 105 91, 104 102"
+                                stroke="#0d0704"
+                                stroke-width="11"
+                                stroke-linecap="round"
+                            />
+                            <path
+                                d="M88 80 C98 83, 105 91, 104 102"
+                                stroke="url(#gWoodMid)"
+                                stroke-width="7.4"
+                                stroke-linecap="round"
+                            />
+                            <path d="M91 83 C99 88, 102 94, 101 101" stroke="#0d0704" stroke-width="2.2" stroke-linecap="round" />
+                            <path d="M89 79 C96 81, 103 87, 104 94" stroke="#d29c6a" stroke-width="1.3" stroke-linecap="round" opacity="0.7" />
+                            <!-- Chunky dark-inked wooden fist resting on pill edge -->
+                            <rect x="95" y="100" width="16" height="12" rx="4.5" fill="url(#gWoodLight)" stroke="#0d0704" stroke-width="2.2" />
+                            <path d="M99 101 V111 M103 101 V111 M107 101 V111" stroke="#0d0704" stroke-width="1.5" />
+                            <path d="M104 88 C110 85, 114 89, 109 93 C106 94, 104 91, 104 88 Z" fill="url(#gMossLeaf)" stroke="#0d0704" stroke-width="1.1" />
+
+                            <!-- Muscular Braided-Wood Torso & Thick Root Legs -->
+                            <!-- Base dark-inked torso + stance legs -->
+                            <path
+                                d="M56 74
+                                   C52 84, 52 94, 57 100
+                                   L52 112 C51 115, 62 115, 64 112 L68 102 L74 102 L78 112 C80 115, 92 115, 91 112 L86 100
+                                   C92 93, 93 84, 88 74 Z"
+                                fill="url(#gWoodDark)"
+                                stroke="#0d0704"
+                                stroke-width="2.4"
+                                stroke-linejoin="round"
+                            />
+                            <!-- Sculpted pectoral wood bundles -->
+                            <path d="M57 77 C63 75, 70 78, 71 84 C65 86, 58 84, 57 77 Z" fill="url(#gWoodLight)" stroke="#0d0704" stroke-width="1.8" />
+                            <path d="M87 77 C81 75, 74 78, 73 84 C79 86, 86 84, 87 77 Z" fill="url(#gWoodMid)" stroke="#0d0704" stroke-width="1.8" />
+                            <!-- Moss accent on upper chest crevice -->
+                            <path d="M70 75 C73 74, 76 76, 74 79 C71 80, 69 78, 70 75 Z" fill="#65a30d" opacity="0.85" />
+                            <!-- Interwoven oblique / rib wood fibers -->
+                            <path d="M58 86 C64 89, 71 88, 74 93 C68 96, 60 94, 58 86 Z" fill="url(#gWoodMid)" stroke="#0d0704" stroke-width="1.7" />
+                            <path d="M86 86 C80 89, 75 90, 72 95 C78 97, 84 94, 86 86 Z" fill="url(#gWoodLight)" stroke="#0d0704" stroke-width="1.7" />
+                            <!-- Braided wooden leg bundles -->
+                            <path d="M59 95 C63 99, 64 106, 60 112" stroke="#d29c6a" stroke-width="2" stroke-linecap="round" opacity="0.7" />
+                            <path d="M55 96 C58 101, 56 107, 54 112" stroke="#0d0704" stroke-width="1.6" stroke-linecap="round" />
+                            <path d="M82 95 C79 100, 81 106, 85 112" stroke="#d29c6a" stroke-width="2" stroke-linecap="round" opacity="0.65" />
+                            <path d="M85 97 C85 102, 87 107, 89 112" stroke="#0d0704" stroke-width="1.6" stroke-linecap="round" />
+                            <!-- Foot sprout leaf -->
+                            <path d="M88 106 C93 102, 97 105, 93 109 C90 110, 88 108, 88 106 Z" fill="url(#gMossLeaf)" stroke="#0d0704" stroke-width="1.1" />
+
+                            <!-- Neck recess shadow -->
+                            <ellipse cx="72" cy="75" rx="12" ry="3.8" fill="#0d0704" opacity="0.75" />
+
+                            <!-- === TALL BOLD-INKED WOODEN-PLANK CROWN HEAD (modeled after bold comic-3D reference) === -->
+                            <!-- Back shadowed bark ridges -->
+                            <path
+                                d="M45 27 L47 16 L54 20 L59 9 L66 13 L71 5 L78 12 L84 8 L88 18 L94 14 L96 27"
+                                fill="#4a2c17"
+                                stroke="#0d0704"
+                                stroke-width="2.2"
+                                stroke-linejoin="round"
+                            />
+                            <!-- Main tall sculpted vertical-plank head -->
+                            <path
+                                d="M46 28
+                                   L51 22 L56 26 L61 12 L68 15 L73 6 L81 12 L86 9 L91 19 L96 16 L99 28
+                                   C100 45, 97 62, 87 70
+                                   C79 75, 65 75, 57 70
+                                   C47 62, 44 45, 46 28 Z"
+                                fill="url(#gHeadBark)"
+                                stroke="#0d0704"
+                                stroke-width="2.6"
+                                stroke-linejoin="round"
+                            />
+                            <!-- Edge depth shading inside head -->
+                            <path
+                                d="M46 28
+                                   L51 22 L56 26 L61 12 L68 15 L73 6 L81 12 L86 9 L91 19 L96 16 L99 28
+                                   C100 45, 97 62, 87 70
+                                   C79 75, 65 75, 57 70
+                                   C47 62, 44 45, 46 28 Z"
+                                fill="url(#gHeadShade)"
+                            />
+
+                            <!-- Deep vertical wood-plank grooves running down from jagged crown -->
+                            <path d="M55 24 C55 34, 54 44, 54 64" stroke="#1d0e06" stroke-width="1.5" stroke-linecap="round" opacity="0.75" />
+                            <path d="M62 15 C62 27, 62 36, 61 42" stroke="#1d0e06" stroke-width="1.6" stroke-linecap="round" opacity="0.8" />
+                            <path d="M68 15 C69 25, 69 34, 68 41" stroke="#1d0e06" stroke-width="1.35" stroke-linecap="round" opacity="0.65" />
+                            <path d="M74 8 C74 22, 74 34, 73 47" stroke="#1d0e06" stroke-width="1.7" stroke-linecap="round" opacity="0.8" />
+                            <path d="M81 12 C81 24, 81 33, 81 40" stroke="#1d0e06" stroke-width="1.4" stroke-linecap="round" opacity="0.7" />
+                            <path d="M88 15 C89 28, 90 42, 89 63" stroke="#1d0e06" stroke-width="1.5" stroke-linecap="round" opacity="0.75" />
+                            <!-- Crisp sunlit vertical bark highlight fibers -->
+                            <path d="M65 18 V35 M77 14 V38 M72 52 V70" stroke="#e2b384" stroke-width="1.1" stroke-linecap="round" opacity="0.45" />
+
+                            <!-- Clean round glossy eyes (authentic reference style) -->
+                            <circle cx="59.5" cy="48.5" r="7.2" fill="url(#gDeepEye)" stroke="#0d0704" stroke-width="1.5" />
+                            <circle cx="57.2" cy="45.8" r="2.35" fill="#ffffff" />
+                            <circle cx="62" cy="51.2" r="0.85" fill="#ffffff" opacity="0.55" />
+
+                            <circle cx="84.5" cy="48.5" r="7.2" fill="url(#gDeepEye)" stroke="#0d0704" stroke-width="1.5" />
+                            <circle cx="82.2" cy="45.8" r="2.35" fill="#ffffff" />
+                            <circle cx="87" cy="51.2" r="0.85" fill="#ffffff" opacity="0.55" />
+
+                            <!-- Warm crisp smile carved into the wood -->
+                            <path d="M65.5 60.5 C69.5 64, 75.5 64, 79.5 60.5" stroke="#0d0704" stroke-width="2" stroke-linecap="round" />
+                        </svg>
+
+                        <a
+                            href="https://github.com/sponsors/almightygodthor"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="btn-primary sponsor-groot-btn"
+                        >
+                            Sponsor on GitHub
+                        </a>
+
+                        <!-- Carved wooden Global board physically gripped by Groot's sculpted root hands -->
+                        <div class="groot-hang-stage">
+                            <div class="groot-world-board">
+                                <span aria-hidden="true">🌐</span>
+                                <span>Global</span>
+                            </div>
+                        </div>
+                    </div>
+
                     <a href="#steps" class="btn-secondary">
                         How to Donate
                     </a>
@@ -101,6 +308,7 @@
             </div>
 
             <aside class="profile-card" aria-label="Developer profile">
+                <span class="profile-rune-bg" aria-hidden="true">ᚦ</span>
                 <div class="avatar-frame">
                     <img
                         src="https://avatars.githubusercontent.com/u/81786979?v=4"
@@ -122,48 +330,19 @@
             </aside>
         </section>
 
-        <!-- GitHub Sponsors -->
-        <section id="sponsor" class="frost sponsor-panel" data-reveal data-delay="60">
-            <div class="section-head">
-                <div>
-                    <h2>GitHub Sponsors</h2>
-                    <p>Direct, secure one-time or monthly support through GitHub.</p>
-                </div>
-            </div>
-
-            <div class="url-bar">
-                <span class="url-text">https://github.com/sponsors/almightygodthor</span>
-                <button type="button" class="copy-btn" id="copySponsorUrl">Copy Link</button>
-            </div>
-
-            <div class="highlights-row">
-                <div class="mini-pill">
-                    <strong>Build Servers</strong>
-                    <span>CI runners and release storage</span>
-                </div>
-                <div class="mini-pill">
-                    <strong>Testing Hardware</strong>
-                    <span>Devices and bringup parts</span>
-                </div>
-                <div class="mini-pill">
-                    <strong>Zero Extra Fees</strong>
-                    <span>Handled directly by GitHub</span>
-                </div>
-            </div>
-        </section>
-
         <!-- Simple 4-Step Guide -->
-        <section id="steps" class="frost steps-panel" data-reveal data-delay="100">
+        <section id="steps" class="frost steps-panel" data-reveal data-delay="80">
+            <span class="panel-rune-bg" aria-hidden="true">ᛏ</span>
             <div class="section-head">
                 <div>
-                    <h2>How to Log In &amp; Donate</h2>
+                    <h2>How to Log In &amp; <span class="runic-word">Donate</span></h2>
                     <p>Four quick steps using your GitHub account.</p>
                 </div>
             </div>
 
             <div class="steps-grid">
                 <article class="frost-card step-card" data-reveal data-delay="40">
-                    <span class="step-num">01</span>
+                    <span class="step-num">01 <span class="runic-step" aria-hidden="true">· ᚠ</span></span>
                     <h3>Sign in to GitHub</h3>
                     <p>Log in to your GitHub account or create one in under a minute.</p>
                     <a
@@ -177,7 +356,7 @@
                 </article>
 
                 <article class="frost-card step-card" data-reveal data-delay="90">
-                    <span class="step-num">02</span>
+                    <span class="step-num">02 <span class="runic-step" aria-hidden="true">· ᚢ</span></span>
                     <h3>Open Sponsor Page</h3>
                     <p>Visit the official @almightygodthor GitHub Sponsors page.</p>
                     <a
@@ -191,13 +370,13 @@
                 </article>
 
                 <article class="frost-card step-card" data-reveal data-delay="140">
-                    <span class="step-num">03</span>
+                    <span class="step-num">03 <span class="runic-step" aria-hidden="true">· ᚦ</span></span>
                     <h3>Choose an Amount</h3>
                     <p>Pick a monthly tier or a one-time contribution that fits you.</p>
                 </article>
 
                 <article class="frost-card step-card" data-reveal data-delay="190">
-                    <span class="step-num">04</span>
+                    <span class="step-num">04 <span class="runic-step" aria-hidden="true">· ᚨ</span></span>
                     <h3>Confirm Checkout</h3>
                     <p>Complete payment safely through GitHub. Cancel or adjust anytime.</p>
                 </article>
@@ -209,12 +388,31 @@
                 <a href="https://github.com/almightygodthor" target="_blank" rel="noopener noreferrer">
                     @almightygodthor
                 </a>
-                · GitHub Sponsors
+                ·
+                <span class="footer-runes" aria-hidden="true">ᚦ ᛟ ᚱ</span>
             </p>
         </footer>
     </main>
 
-    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <!-- Floating Bottom Frosted Dock -->
+    <div class="dock-wrap">
+        <nav class="dock" id="floatingDock" aria-label="Floating bottom navigation">
+            <a href="#top" class="dock-brand">
+                <img
+                    class="dock-avatar"
+                    src="https://avatars.githubusercontent.com/u/81786979?v=4"
+                    alt="@almightygodthor avatar"
+                    width="34"
+                    height="34"
+                >
+                <span class="dock-handle">@almightygodthor</span>
+            </a>
+
+            <a href="#steps" class="dock-steps-btn">
+                Steps
+            </a>
+        </nav>
+    </div>
 
     <script src="assets/js/app.js"></script>
 </body>
