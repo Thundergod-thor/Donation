@@ -1,6 +1,6 @@
 /* ==========================================================================
-   THE ODIN FORCE — DOOMSDAY SANCTUM
-   Smooth Scrolling, Scroll-Reveal Engine & Odin-Force Canvas
+   SUPPORT @ALMIGHTYGODTHOR
+   Smooth Scroll, Reveal Observer & Subtle Ambient Light Motes
    ========================================================================== */
 
 (() => {
@@ -10,28 +10,28 @@
     const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
     /* ----------------------------------------------------------------------
-       1. Scroll Progress Indicator
+       1. Scroll Progress
        ---------------------------------------------------------------------- */
     const progressBar = document.getElementById("scrollProgress");
-    const updateScrollProgress = () => {
+    const updateProgress = () => {
         if (!progressBar) return;
-        const scrollTop = window.scrollY || document.documentElement.scrollTop;
-        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-        const pct = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
+        const top = window.scrollY || document.documentElement.scrollTop;
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = max > 0 ? Math.min(100, Math.max(0, (top / max) * 100)) : 0;
         progressBar.style.width = `${pct.toFixed(2)}%`;
     };
 
-    window.addEventListener("scroll", updateScrollProgress, { passive: true });
-    updateScrollProgress();
+    window.addEventListener("scroll", updateProgress, { passive: true });
+    updateProgress();
 
     /* ----------------------------------------------------------------------
-       2. Smooth Anchor Scrolling
+       2. Smooth Anchor Navigation
        ---------------------------------------------------------------------- */
-    document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
-        anchor.addEventListener("click", (event) => {
-            const targetId = anchor.getAttribute("href");
-            if (!targetId || targetId === "#") return;
-            const target = document.querySelector(targetId);
+    document.querySelectorAll('a[href^="#"]').forEach((link) => {
+        link.addEventListener("click", (event) => {
+            const id = link.getAttribute("href");
+            if (!id || id === "#") return;
+            const target = document.querySelector(id);
             if (!target) return;
             event.preventDefault();
             target.scrollIntoView({
@@ -42,10 +42,10 @@
     });
 
     /* ----------------------------------------------------------------------
-       3. IntersectionObserver Scroll-Reveal Engine (with fast-scroll fallback)
+       3. Scroll-Reveal Engine (with fast-scroll fallback)
        ---------------------------------------------------------------------- */
     const revealEls = Array.from(document.querySelectorAll("[data-reveal]"));
-    const revealElement = (el) => {
+    const reveal = (el) => {
         if (el.classList.contains("revealed")) return;
         const delay = el.dataset.delay || "0";
         el.style.transitionDelay = `${delay}ms`;
@@ -53,68 +53,66 @@
     };
 
     if (prefersReducedMotion || !("IntersectionObserver" in window)) {
-        revealEls.forEach(revealElement);
+        revealEls.forEach(reveal);
     } else {
         const observer = new IntersectionObserver(
             (entries, obs) => {
                 entries.forEach((entry) => {
                     if (!entry.isIntersecting) return;
-                    revealElement(entry.target);
+                    reveal(entry.target);
                     obs.unobserve(entry.target);
                 });
             },
-            { threshold: 0.08, rootMargin: "0px 0px -24px 0px" }
+            { threshold: 0.08, rootMargin: "0px 0px -20px 0px" }
         );
 
         revealEls.forEach((el) => observer.observe(el));
 
-        const revealPassedElements = () => {
-            const threshold = window.innerHeight * 0.96;
+        const checkPassed = () => {
+            const limit = window.innerHeight * 0.96;
             revealEls.forEach((el) => {
                 if (el.classList.contains("revealed")) return;
-                if (el.getBoundingClientRect().top <= threshold) {
-                    revealElement(el);
+                if (el.getBoundingClientRect().top <= limit) {
+                    reveal(el);
                     observer.unobserve(el);
                 }
             });
         };
 
-        window.addEventListener("scroll", revealPassedElements, { passive: true });
-        revealPassedElements();
+        window.addEventListener("scroll", checkPassed, { passive: true });
+        checkPassed();
     }
 
     /* ----------------------------------------------------------------------
-       4. Copy GitHub Sponsors Link + Toast Feedback
+       4. Copy Sponsor Link + Toast
        ---------------------------------------------------------------------- */
     const copyBtn = document.getElementById("copySponsorUrl");
     const toast = document.getElementById("toast");
     let toastTimer = null;
 
-    const showToast = (message) => {
+    const showToast = (msg) => {
         if (!toast) return;
-        toast.textContent = message;
+        toast.textContent = msg;
         toast.classList.add("show");
         clearTimeout(toastTimer);
-        toastTimer = setTimeout(() => {
-            toast.classList.remove("show");
-        }, 2600);
+        toastTimer = setTimeout(() => toast.classList.remove("show"), 2400);
     };
 
     if (copyBtn) {
         copyBtn.addEventListener("click", async () => {
             try {
                 await navigator.clipboard.writeText(SPONSOR_URL);
-                showToast("GitHub Sponsors link copied to clipboard");
+                showToast("Sponsor link copied");
             } catch {
-                showToast("Sponsor URL: github.com/sponsors/almightygodthor");
+                showToast(SPONSOR_URL);
             }
         });
     }
 
     /* ----------------------------------------------------------------------
-       5. Odin Force Ambient Canvas (Embers + Distant Doomsday Lightning)
+       5. Subtle Ambient Light Motes (Doomsday Green, Odin Gold, Thor Blue)
        ---------------------------------------------------------------------- */
-    const canvas = document.getElementById("odinCanvas");
+    const canvas = document.getElementById("ambientCanvas");
     if (!canvas || prefersReducedMotion) return;
 
     const ctx = canvas.getContext("2d");
@@ -122,10 +120,9 @@
 
     let width = 0;
     let height = 0;
-    let dpr = 1;
 
     const resize = () => {
-        dpr = Math.min(window.devicePixelRatio || 1, 2);
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
         width = window.innerWidth;
         height = window.innerHeight;
         canvas.width = Math.floor(width * dpr);
@@ -136,90 +133,45 @@
     resize();
     window.addEventListener("resize", resize, { passive: true });
 
-    const particleCount = width < 640 ? 24 : 46;
-    const embers = Array.from({ length: particleCount }, () => ({
+    const palette = [
+        "rgba(52, 211, 153,",   // Doomsday green
+        "rgba(250, 204, 21,",   // Odinforce gold
+        "rgba(56, 189, 248,"    // Thor blue
+    ];
+
+    const count = width < 640 ? 18 : 34;
+    const motes = Array.from({ length: count }, () => ({
         x: Math.random() * width,
         y: Math.random() * height,
-        r: Math.random() * 2 + 0.8,
-        vy: -(Math.random() * 0.45 + 0.18),
-        vx: (Math.random() - 0.5) * 0.25,
-        alpha: Math.random() * 0.55 + 0.2,
-        gold: Math.random() > 0.48
+        r: Math.random() * 1.8 + 0.6,
+        vy: -(Math.random() * 0.28 + 0.1),
+        vx: (Math.random() - 0.5) * 0.16,
+        alpha: Math.random() * 0.36 + 0.12,
+        color: palette[Math.floor(Math.random() * palette.length)]
     }));
 
-    let lightningBolt = null;
-    let nextBoltIn = 140;
-
-    const spawnLightning = () => {
-        const startX = Math.random() * width * 0.8 + width * 0.1;
-        let x = startX;
-        let y = 0;
-        const segments = [{ x, y }];
-        const steps = 8 + Math.floor(Math.random() * 6);
-        for (let i = 0; i < steps; i++) {
-            x += (Math.random() - 0.5) * 90;
-            y += height / (steps + 2);
-            segments.push({ x, y });
-        }
-        lightningBolt = {
-            segments,
-            life: 1
-        };
-    };
-
-    const tick = () => {
+    const draw = () => {
         ctx.clearRect(0, 0, width, height);
 
-        // Draw floating Odin Force embers
-        for (const p of embers) {
-            p.x += p.vx;
-            p.y += p.vy;
-            if (p.y < -12) {
-                p.y = height + 12;
-                p.x = Math.random() * width;
+        for (const m of motes) {
+            m.x += m.vx;
+            m.y += m.vy;
+
+            if (m.y < -10) {
+                m.y = height + 10;
+                m.x = Math.random() * width;
             }
-            if (p.x < -12) p.x = width + 12;
-            if (p.x > width + 12) p.x = -12;
+            if (m.x < -10) m.x = width + 10;
+            if (m.x > width + 10) m.x = -10;
 
             ctx.beginPath();
-            ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-            ctx.fillStyle = p.gold
-                ? `rgba(245, 196, 81, ${p.alpha})`
-                : `rgba(92, 225, 255, ${p.alpha})`;
-            ctx.shadowBlur = 10;
-            ctx.shadowColor = p.gold ? "rgba(245, 196, 81, 0.7)" : "rgba(92, 225, 255, 0.7)";
+            ctx.arc(m.x, m.y, m.r, 0, Math.PI * 2);
+            ctx.fillStyle = `${m.color} ${m.alpha})`;
             ctx.fill();
         }
-        ctx.shadowBlur = 0;
 
-        // Occasional distant lightning arc
-        nextBoltIn -= 1;
-        if (nextBoltIn <= 0 && !lightningBolt) {
-            spawnLightning();
-            nextBoltIn = 220 + Math.floor(Math.random() * 260);
-        }
-
-        if (lightningBolt) {
-            ctx.beginPath();
-            lightningBolt.segments.forEach((pt, idx) => {
-                if (idx === 0) ctx.moveTo(pt.x, pt.y);
-                else ctx.lineTo(pt.x, pt.y);
-            });
-            ctx.strokeStyle = `rgba(145, 232, 255, ${lightningBolt.life * 0.42})`;
-            ctx.lineWidth = 1.6;
-            ctx.shadowBlur = 18;
-            ctx.shadowColor = "rgba(92, 225, 255, 0.85)";
-            ctx.stroke();
-            ctx.shadowBlur = 0;
-
-            lightningBolt.life -= 0.06;
-            if (lightningBolt.life <= 0) {
-                lightningBolt = null;
-            }
-        }
-
-        requestAnimationFrame(tick);
+        requestAnimationFrame(draw);
     };
 
-    requestAnimationFrame(tick);
+    requestAnimationFrame(draw);
 })();
