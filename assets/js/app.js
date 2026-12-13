@@ -1,18 +1,20 @@
 /* ==========================================================================
    SUPPORT @ALMIGHTYGODTHOR
-   Smooth Scroll, Reveal Observer & Subtle Ambient Light Motes
+   Bottom Scroll-Adaptive Dock, Smooth Reveal & Subtle Ambient Motes
    ========================================================================== */
 
 (() => {
     "use strict";
 
-    const SPONSOR_URL = "https://github.com/sponsors/almightygodthor";
     const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
     /* ----------------------------------------------------------------------
-       1. Scroll Progress
+       1. Scroll Progress & Bottom Dock Compact-on-Scroll Behavior
        ---------------------------------------------------------------------- */
     const progressBar = document.getElementById("scrollProgress");
+    const dock = document.getElementById("floatingDock");
+    let scrollIdleTimer = null;
+
     const updateProgress = () => {
         if (!progressBar) return;
         const top = window.scrollY || document.documentElement.scrollTop;
@@ -21,7 +23,23 @@
         progressBar.style.width = `${pct.toFixed(2)}%`;
     };
 
-    window.addEventListener("scroll", updateProgress, { passive: true });
+    const handleScrollDock = () => {
+        if (!dock) return;
+        dock.classList.add("is-scrolling");
+        clearTimeout(scrollIdleTimer);
+        scrollIdleTimer = setTimeout(() => {
+            dock.classList.remove("is-scrolling");
+        }, 260);
+    };
+
+    window.addEventListener(
+        "scroll",
+        () => {
+            updateProgress();
+            handleScrollDock();
+        },
+        { passive: true }
+    );
     updateProgress();
 
     /* ----------------------------------------------------------------------
@@ -84,33 +102,7 @@
     }
 
     /* ----------------------------------------------------------------------
-       4. Copy Sponsor Link + Toast
-       ---------------------------------------------------------------------- */
-    const copyBtn = document.getElementById("copySponsorUrl");
-    const toast = document.getElementById("toast");
-    let toastTimer = null;
-
-    const showToast = (msg) => {
-        if (!toast) return;
-        toast.textContent = msg;
-        toast.classList.add("show");
-        clearTimeout(toastTimer);
-        toastTimer = setTimeout(() => toast.classList.remove("show"), 2400);
-    };
-
-    if (copyBtn) {
-        copyBtn.addEventListener("click", async () => {
-            try {
-                await navigator.clipboard.writeText(SPONSOR_URL);
-                showToast("Sponsor link copied");
-            } catch {
-                showToast(SPONSOR_URL);
-            }
-        });
-    }
-
-    /* ----------------------------------------------------------------------
-       5. Subtle Ambient Light Motes (Doomsday Green, Odin Gold, Thor Blue)
+       4. Subtle Ambient Light Motes (Doomsday Green, Odin Gold, Thor Blue)
        ---------------------------------------------------------------------- */
     const canvas = document.getElementById("ambientCanvas");
     if (!canvas || prefersReducedMotion) return;
@@ -134,9 +126,9 @@
     window.addEventListener("resize", resize, { passive: true });
 
     const palette = [
-        "rgba(52, 211, 153,",   // Doomsday green
-        "rgba(250, 204, 21,",   // Odinforce gold
-        "rgba(56, 189, 248,"    // Thor blue
+        "rgba(52, 211, 153,",
+        "rgba(250, 204, 21,",
+        "rgba(56, 189, 248,"
     ];
 
     const count = width < 640 ? 18 : 34;
