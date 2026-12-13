@@ -3,324 +3,217 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>Odin Force • Sponsor @almightygodthor</title>
+    <title>Sponsor @almightygodthor</title>
     <meta
         name="description"
-        content="Fuel the Odin Force & Doomsday Forge. Support @almightygodthor's open-source Android kernels, custom ROMs, and device bringups via GitHub Sponsors."
+        content="Support @almightygodthor's open-source Android ROMs, kernels, and device bringups via GitHub Sponsors."
     >
-    <meta property="og:title" content="Odin Force • Sponsor @almightygodthor">
+    <meta property="og:title" content="Sponsor @almightygodthor">
     <meta
         property="og:description"
-        content="Support open-source Android development, custom ROMs, and device bringups on GitHub Sponsors."
+        content="Support open-source Android development via GitHub Sponsors."
     >
     <meta property="og:image" content="https://avatars.githubusercontent.com/u/81786979?v=4">
-    <meta name="theme-color" content="#03050b">
+    <meta name="theme-color" content="#040706">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
         rel="stylesheet"
     >
     <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
-    <!-- Scroll Progress -->
     <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
-    <!-- Ambient Odin Force & Doomsday Layers -->
-    <div class="aurora-layer" aria-hidden="true">
-        <div class="aurora-orb cyan"></div>
-        <div class="aurora-orb gold"></div>
-        <div class="aurora-orb crimson"></div>
+    <!-- Ambient Doomsday Green + Odinforce Gold & Blue Glow -->
+    <div class="ambient-bg" aria-hidden="true">
+        <div class="glow-orb doom"></div>
+        <div class="glow-orb odin-blue"></div>
+        <div class="glow-orb odin-gold"></div>
     </div>
-    <div class="rune-grid" aria-hidden="true"></div>
-    <canvas id="odinCanvas" aria-hidden="true"></canvas>
+    <canvas id="ambientCanvas" aria-hidden="true"></canvas>
+    <div class="subtle-grain" aria-hidden="true"></div>
 
-    <!-- Floating Glass Navigation -->
-    <header class="navbar-wrap">
-        <nav class="navbar" aria-label="Primary navigation">
-            <a href="#top" class="brand">
+    <!-- Minimal Frosted Navbar -->
+    <header class="nav-wrap">
+        <nav class="nav" aria-label="Primary navigation">
+            <a href="#top" class="nav-brand">
                 <img
-                    class="brand-avatar"
+                    class="nav-avatar"
                     src="https://avatars.githubusercontent.com/u/81786979?v=4"
-                    alt="almightygodthor profile avatar"
-                    width="34"
-                    height="34"
+                    alt="@almightygodthor avatar"
+                    width="32"
+                    height="32"
                 >
-                <span class="brand-text">
-                    <span class="brand-name">ODIN FORCE</span>
-                    <span class="brand-sub">Doomsday Sanctum</span>
-                </span>
+                <span class="nav-handle">@almightygodthor</span>
             </a>
 
             <div class="nav-links">
                 <a href="#sponsor" class="nav-link">Sponsor</a>
                 <a href="#steps" class="nav-link">How to Donate</a>
-                <a href="#impact" class="nav-link">The Forge</a>
             </div>
 
             <a
                 href="https://github.com/sponsors/almightygodthor"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="nav-cta"
+                class="nav-btn"
             >
-                ⚡ Sponsor
+                Sponsor on GitHub
             </a>
         </nav>
     </header>
 
-    <!-- Main Content -->
-    <main id="top" class="container">
-        <!-- Hero Section -->
-        <section class="glass-panel hero" data-reveal>
+    <main id="top" class="page">
+        <!-- Hero -->
+        <section class="frost hero" data-reveal>
             <div>
-                <div class="hero-badge">
-                    <span class="pulse-dot"></span>
-                    Odin Force • Doomsday Edition
+                <div class="hero-tag">
+                    <span class="status-dot"></span>
+                    Open-Source Sponsorship
                 </div>
 
-                <h1 class="hero-title">
-                    Channel The<br>Odin Force.
+                <h1>
+                    Keep The Forge<br>
+                    <span>Running.</span>
                 </h1>
 
-                <p class="hero-subtitle">
-                    Forging battle-tested custom AOSP ROMs, Android kernels, and device bringups
-                    built to endure Doomsday. Your sponsorship powers high-speed CI servers,
-                    testing hardware, and relentless open-source releases.
+                <p class="hero-lead">
+                    Building custom AOSP ROMs, Android kernels, and stable device bringups.
+                    Sponsorships fund build servers, testing hardware, and ongoing releases.
                 </p>
 
-                <div class="hero-actions">
+                <div class="actions">
                     <a
                         href="https://github.com/sponsors/almightygodthor"
                         target="_blank"
                         rel="noopener noreferrer"
                         class="btn-primary"
                     >
-                        ⚡ Sponsor on GitHub
+                        Sponsor on GitHub
                     </a>
-                    <a href="#steps" class="btn-glass">
-                        How to Sign In &amp; Donate
+                    <a href="#steps" class="btn-secondary">
+                        How to Donate
                     </a>
                 </div>
             </div>
 
-            <aside class="profile-sanctum" aria-label="Creator profile">
+            <aside class="profile-card" aria-label="Developer profile">
+                <div class="avatar-frame">
+                    <img
+                        src="https://avatars.githubusercontent.com/u/81786979?v=4"
+                        alt="@almightygodthor GitHub profile picture"
+                        width="112"
+                        height="112"
+                    >
+                </div>
+                <div class="profile-name">@almightygodthor</div>
+                <div class="profile-bio">Android ROM &amp; Kernel Maintainer</div>
                 <a
                     href="https://github.com/almightygodthor"
                     target="_blank"
                     rel="noopener noreferrer"
-                    class="avatar-ring"
-                    title="Visit @almightygodthor on GitHub"
+                    class="profile-link"
                 >
-                    <img
-                        class="avatar-img"
-                        src="https://avatars.githubusercontent.com/u/81786979?v=4"
-                        alt="@almightygodthor GitHub profile picture"
-                        width="136"
-                        height="136"
-                    >
+                    github.com/almightygodthor →
                 </a>
-                <div class="profile-handle">@almightygodthor</div>
-                <div class="profile-role">God of Thunder • Open-Source Maintainer</div>
-                <div class="profile-tags">
-                    <span class="tag">AOSP &amp; Kernels</span>
-                    <span class="tag">Device Bringup</span>
-                    <span class="tag">Odin Force</span>
-                </div>
             </aside>
         </section>
 
-        <!-- GitHub Sponsors Section -->
-        <section id="sponsor" class="glass-panel section-block" data-reveal data-delay="60">
-            <div class="section-header">
-                <span class="section-eyebrow">Official Tribute Channel</span>
-                <h2 class="section-title">Support via GitHub Sponsors</h2>
-                <p class="section-desc">
-                    All support is handled securely and transparently through GitHub Sponsors —
-                    no third-party links, no friction, zero platform fees on personal sponsorships.
-                </p>
+        <!-- GitHub Sponsors -->
+        <section id="sponsor" class="frost sponsor-panel" data-reveal data-delay="60">
+            <div class="section-head">
+                <div>
+                    <h2>GitHub Sponsors</h2>
+                    <p>Direct, secure one-time or monthly support through GitHub.</p>
+                </div>
             </div>
 
-            <div class="sponsor-stage">
-                <div class="glass-card sponsor-main">
-                    <div>
-                        <span class="sponsor-pill">⚡ Verified GitHub Sponsor</span>
-                        <h3 style="margin-top: 14px; margin-bottom: 10px;">
-                            Empower @almightygodthor Directly
-                        </h3>
-                        <p>
-                            Whether you choose a one-time Doomsday tribute or a monthly Odin Force
-                            tier, every contribution keeps the build forge running at full thunder.
-                        </p>
-                    </div>
+            <div class="url-bar">
+                <span class="url-text">https://github.com/sponsors/almightygodthor</span>
+                <button type="button" class="copy-btn" id="copySponsorUrl">Copy Link</button>
+            </div>
 
-                    <div class="sponsor-url-box">
-                        <span>https://github.com/sponsors/almightygodthor</span>
-                        <button type="button" class="copy-btn" id="copySponsorUrl">Copy Link</button>
-                    </div>
-
-                    <div class="hero-actions">
-                        <a
-                            href="https://github.com/sponsors/almightygodthor"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="btn-primary"
-                        >
-                            Open GitHub Sponsors →
-                        </a>
-                    </div>
+            <div class="highlights-row">
+                <div class="mini-pill">
+                    <strong>Build Servers</strong>
+                    <span>CI runners and release storage</span>
                 </div>
-
-                <div class="glass-card sponsor-perks">
-                    <div class="perk-item">
-                        <div class="perk-icon">🛡️</div>
-                        <div>
-                            <h4>GitHub-Protected Checkout</h4>
-                            <p>Pay safely with card or GitHub-supported billing inside your account.</p>
-                        </div>
-                    </div>
-
-                    <div class="perk-item">
-                        <div class="perk-icon">⚡</div>
-                        <div>
-                            <h4>One-Time or Monthly</h4>
-                            <p>Flexible tiers — sponsor once or fuel continuous monthly development.</p>
-                        </div>
-                    </div>
-
-                    <div class="perk-item">
-                        <div class="perk-icon">🌩️</div>
-                        <div>
-                            <h4>Public Sponsor Badge</h4>
-                            <p>Earn recognition on GitHub as a supporter of the Odin Force forge.</p>
-                        </div>
-                    </div>
+                <div class="mini-pill">
+                    <strong>Testing Hardware</strong>
+                    <span>Devices and bringup parts</span>
+                </div>
+                <div class="mini-pill">
+                    <strong>Zero Extra Fees</strong>
+                    <span>Handled directly by GitHub</span>
                 </div>
             </div>
         </section>
 
-        <!-- Simple Steps to Login & Donate -->
-        <section id="steps" class="glass-panel section-block" data-reveal data-delay="80">
-            <div class="section-header">
-                <span class="section-eyebrow">Simple 4-Step Guide</span>
-                <h2 class="section-title">How to Log In &amp; Donate</h2>
-                <p class="section-desc">
-                    New to GitHub Sponsors? Follow these four quick steps to sign in and send your
-                    support cleanly.
-                </p>
+        <!-- Simple 4-Step Guide -->
+        <section id="steps" class="frost steps-panel" data-reveal data-delay="100">
+            <div class="section-head">
+                <div>
+                    <h2>How to Log In &amp; Donate</h2>
+                    <p>Four quick steps using your GitHub account.</p>
+                </div>
             </div>
 
             <div class="steps-grid">
-                <article class="glass-card step-card" data-reveal data-delay="40">
-                    <div class="step-num">1</div>
-                    <h3>Sign In to GitHub</h3>
-                    <p>
-                        Log in to your existing GitHub account, or create a free account in under a
-                        minute if you don't have one yet.
-                    </p>
+                <article class="frost-card step-card" data-reveal data-delay="40">
+                    <span class="step-num">01</span>
+                    <h3>Sign in to GitHub</h3>
+                    <p>Log in to your GitHub account or create one in under a minute.</p>
                     <a
                         href="https://github.com/login"
                         target="_blank"
                         rel="noopener noreferrer"
                         class="step-link"
                     >
-                        GitHub Login →
+                        Sign in →
                     </a>
                 </article>
 
-                <article class="glass-card step-card" data-reveal data-delay="110">
-                    <div class="step-num">2</div>
-                    <h3>Visit Sponsor Page</h3>
-                    <p>
-                        Open the official <strong>@almightygodthor</strong> GitHub Sponsors page
-                        using any Sponsor button on this site.
-                    </p>
+                <article class="frost-card step-card" data-reveal data-delay="90">
+                    <span class="step-num">02</span>
+                    <h3>Open Sponsor Page</h3>
+                    <p>Visit the official @almightygodthor GitHub Sponsors page.</p>
                     <a
                         href="https://github.com/sponsors/almightygodthor"
                         target="_blank"
                         rel="noopener noreferrer"
                         class="step-link"
                     >
-                        Open Sponsor Page →
+                        Open page →
                     </a>
                 </article>
 
-                <article class="glass-card step-card" data-reveal data-delay="180">
-                    <div class="step-num">3</div>
-                    <h3>Choose Your Tier</h3>
-                    <p>
-                        Select either a <strong>Monthly</strong> Odin Force tier or a
-                        <strong>One-time</strong> tribute amount that works for you.
-                    </p>
+                <article class="frost-card step-card" data-reveal data-delay="140">
+                    <span class="step-num">03</span>
+                    <h3>Choose an Amount</h3>
+                    <p>Pick a monthly tier or a one-time contribution that fits you.</p>
                 </article>
 
-                <article class="glass-card step-card" data-reveal data-delay="250">
-                    <div class="step-num">4</div>
-                    <h3>Confirm &amp; Power On</h3>
-                    <p>
-                        Complete checkout securely through GitHub. You'll receive an instant
-                        receipt and can manage or cancel anytime.
-                    </p>
+                <article class="frost-card step-card" data-reveal data-delay="190">
+                    <span class="step-num">04</span>
+                    <h3>Confirm Checkout</h3>
+                    <p>Complete payment safely through GitHub. Cancel or adjust anytime.</p>
                 </article>
             </div>
         </section>
 
-        <!-- Impact Pillars -->
-        <section id="impact" class="glass-panel section-block" data-reveal data-delay="80">
-            <div class="section-header">
-                <span class="section-eyebrow">Where The Thunder Goes</span>
-                <h2 class="section-title">Sustaining The Doomsday Forge</h2>
-                <p class="section-desc">
-                    Every sponsorship directly fuels infrastructure, hardware, and long-term open-source
-                    stability.
-                </p>
-            </div>
-
-            <div class="pillars-grid">
-                <article class="glass-card pillar-card" data-reveal data-delay="40">
-                    <div class="pillar-icon">⚙️</div>
-                    <h3>CI &amp; Build Servers</h3>
-                    <p>
-                        High-memory cloud runners for fast AOSP ROM compilations, automated kernel
-                        builds, and release hosting.
-                    </p>
-                </article>
-
-                <article class="glass-card pillar-card" data-reveal data-delay="120">
-                    <div class="pillar-icon">📱</div>
-                    <h3>Device Bringups</h3>
-                    <p>
-                        Testing hardware, replacement parts, and firmware research to keep devices
-                        alive long after official support ends.
-                    </p>
-                </article>
-
-                <article class="glass-card pillar-card" data-reveal data-delay="200">
-                    <div class="pillar-icon">⚡</div>
-                    <h3>Daily-Driver Polish</h3>
-                    <p>
-                        Performance tuning, security patches, and rock-solid daily reliability built
-                        with Odin Force precision.
-                    </p>
-                </article>
-            </div>
-        </section>
-
-        <!-- Footer -->
         <footer class="footer">
             <p>
-                Forged by
                 <a href="https://github.com/almightygodthor" target="_blank" rel="noopener noreferrer">
                     @almightygodthor
                 </a>
-                • Powered by GitHub Sponsors • Odin Force &amp; Doomsday Edition
+                · GitHub Sponsors
             </p>
         </footer>
     </main>
 
-    <!-- Toast -->
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
     <script src="assets/js/app.js"></script>

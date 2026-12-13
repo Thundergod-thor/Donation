@@ -1,25 +1,8 @@
-# ⚡ Odin Force — Sponsor @almightygodthor
+# Sponsor @almightygodthor
 
-> *Forged in open source. Fueled by the Odin Force.* 🌩️
+> *Open-source Android development, supported via GitHub Sponsors.*
 
-Modern glassmorphic GitHub Pages sponsorship hub for **[@almightygodthor](https://github.com/almightygodthor)**, themed around **Thor**, **Doomsday**, and the **Odin Force**.
+Clean frosted-glass GitHub Pages sponsorship hub for **[@almightygodthor](https://github.com/almightygodthor)** with a dark emerald and gold/blue ambient theme.
 
-## ✨ Highlights
-
-- **GitHub Sponsors Only** — Clean, direct integration with [`github.com/sponsors/almightygodthor`](https://github.com/sponsors/almightygodthor) and a 4-step sign-in & donation guide.
-- **Modern Clear Glass UI** — Layered `backdrop-filter` blur, specular borders, and responsive layout tuned for both mobile and desktop.
-- **Smooth Animations** — Scroll progress bar, `IntersectionObserver` blur-to-sharp reveal transitions, and an ambient Odin Force ember & lightning `<canvas>`.
-- **Modular GitHub Pages Structure** — Static HTML/CSS/JS with `.nojekyll` for fast, zero-build deployment.
-
-## 📁 Structure
-
-```text
-├── .nojekyll
-├── index.html
-├── assets/
-│   ├── css/
-│   │   └── styles.css
-│   └── js/
-│       └── app.js
-└── README.md
-```
+- **Sponsor URL:** [github.com/sponsors/almightygodthor](https://github.com/sponsors/almightygodthor)
+- **Responsive UI:** Built for both mobile and desktop with frosted-glass transparency (`backdrop-filter`) and smooth scroll-reveal animations.
